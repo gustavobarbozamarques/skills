@@ -1,5 +1,5 @@
 ---
-name: sdlc-create-intent
+name: create-intent
 description: Use para capturar e esclarecer a intenção do autor, externalizando essa intenção de forma estruturada em um arquivo intend.md, eliminando dúvidas, ambiguidades e lacunas no processo.
 ---
 
