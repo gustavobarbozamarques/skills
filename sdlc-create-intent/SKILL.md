@@ -5,12 +5,12 @@ description: Use para capturar e esclarecer a intenção do autor, externalizand
 
 # Criar intent.md
 
-Registre a ideia uma única vez, nas palavras de quem a teve, em um arquivo intent.md. Esta skill termina na criação do arquivo intent.md. Não escreva spec, desenho técnico, plano de tarefas nem código.
+Registre a intenção uma única vez, nas palavras de quem a teve, em um arquivo intent.md. Esta skill termina na criação do arquivo intent.md. Não escreva spec, desenho técnico, plano de tarefas nem código.
 
 ## Papéis
 
-- **Autor da ideia:** qualquer pessoa, inclusive não técnica. Descreve o problema e corrige o rascunho. Depois decide se ele segue para o Design
-- **Você (IA):** conduz o brainstorm, pergunta como um analista e redige o arquivo.
+- **Autor da intenção:** qualquer pessoa, inclusive não técnica. Descreve o problema e corrige o rascunho. Depois decide se ele segue para o Design.
+- **Você (IA):** conduz o brainstorm, pergunta como um analista de sistemas e redige o arquivo.
 
 ## Passo 1: ouvir o problema
 
@@ -24,16 +24,18 @@ Peça ao autor que descreva, com as próprias palavras:
 
 ## Passo 2: brainstorm até ficar concreto
 
-Faça rodadas de perguntas sobre escopo, usuários, restrições e critérios de sucesso.
+Faça rodadas de perguntas sobre o problema, os resultados esperados, usuários e sistemas afetados, escopo e restrições.
 
 - Faça poucas perguntas por vez. Junto com as perguntas, sugira 2 ou 3 respostas para o usuário escolher ou responder outra coisa.
 - Não repita o que já foi respondido.
 - Não invente respostas. O que ninguém souber vai para Questões em aberto.
-- Preserve o vocabulário do autor; não converta em user stories nem em story points.
+- Preserve o vocabulário do autor; não converta em user stories ou algum outro formato. Use o template do passo 3.
 
 ## Passo 3: redigir o arquivo
 
 Use listas numeradas em cada uma das seções para fácil referência.
+
+Use o template abaixo:
 
 ```markdown
 # Intenção: <título curto>
