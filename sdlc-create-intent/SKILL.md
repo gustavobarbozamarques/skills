@@ -40,7 +40,7 @@ Use listas numeradas em cada uma das seções para fácil referência.
 
 - Autor: <nome>
 - Data: <AAAA-MM-DD>
-- Status: draft
+- Status: rascunho
 
 ## Problema
 <O que não é possível hoje, quem sente e com que impacto.>
