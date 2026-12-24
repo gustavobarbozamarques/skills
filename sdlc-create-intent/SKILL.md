@@ -1,6 +1,6 @@
 ---
 name: sdlc-create-intent
-description: Use ao iniciar o processo SDLC agêntico para capturar a intenção do autor e externalizá-la de forma estruturada criando um arquivo intend.md, eliminando ambiguidades e lacunas.
+description: Use para capturar e esclarecer a intenção do autor, externalizando essa intenção de forma estruturada em um arquivo intend.md, eliminando dúvidas, ambiguidades e lacunas no processo.
 ---
 
 # Criar intent.md
