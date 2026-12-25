@@ -108,7 +108,7 @@ Em cada subseção, cubra o caminho feliz e as exceções e erros.
 <Ameaças relevantes, autenticação, autorização, proteção de dados, validação de entradas, segredos, auditoria.>
 
 ### 3.6 Resiliência
-<Pontos de falha, tempos limite, repetições, idempotência, degradação, recuperação, backup, observabilidade.>
+<Pontos de falha, tempos limite, repetições, idempotência, degradação, recuperação, backup.>
 
 ### 3.7 Desempenho
 <Carga esperada, gargalos, estratégias e como medir.>
