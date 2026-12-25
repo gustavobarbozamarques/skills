@@ -53,7 +53,7 @@ Orientações:
 - Numere com identificadores para referência e rastreio: CTX, INT, RF, INF, CMP, RQ (requisitos) e D (decisões).
 - Cada requisito deve ser verificável. Em vez de "deve ser rápido", escreva "responde em até 2 s com 100 usuários simultâneos". Se o número não for conhecido, registre em Questões em aberto.
 - Em Requisitos, descreva o que é necessário, sem escolher tecnologia. Escolhas vão para Projeto, exceto quando forem restrição do intent.md.
-- Use diagramas Mermaid onde esclarecem (contexto, componentes, dados, estados, sequência), sempre com um texto curto explicando. Pode usar diagramas tanto na seção de requisitos quanto na sessão técnica. Caso tnha muita informação no diagrama, pode também completmentar o diagrama com uma tabela auxiliar com mais detalhes, mas é importante a visão de diagramas.
+- Use diagramas Mermaid onde esclarecem (contexto, componentes, dados, estados, sequência), sempre com um texto curto explicando. Pode usar diagramas tanto na seção de requisitos quanto na sessão técnica. Caso tenha muita informação no diagrama, pode também complementar o diagrama com uma tabela auxiliar com mais detalhes, mas é importante a visão de diagramas.
 - Ajuste a profundidade ao tamanho do problema. Se uma subseção não se aplica, mantenha o título e diga por quê em uma linha, para mostrar que foi considerada.
 - Preserve o vocabulário do autor.
 
@@ -79,10 +79,10 @@ Em cada subseção, cubra o caminho feliz e as exceções e erros.
 <INT: sistemas, pessoas e dispositivos com que interage; o que entra e sai; o que fazer quando a outra parte falha.>
 
 ### 2.3 Funções
-<RF: para cada função: descrição, ator, pré-condições, fluxo principal, fluxos de exceção, resultado e critérios de aceite. Inicie essa seção com um diagrama de casos de uso (novas versões do mermaid tem esse diagrama) que mostre as funções que cada ator executa.>
+<RF: para cada função: descrição, ator, pré-condições, fluxo principal, fluxos de exceção, resultado e critérios de aceite. Inicie essa seção com um diagrama de casos de uso que mostre as funções que cada ator executa.>
 
 ### 2.4 Informações
-<INF: dados manipulados e gerenciados: origem, regras de validação, relações, ciclo de vida, retenção, sensibilidade; tratamento de dado inválido, ausente ou duplicado. Se envolver entidades de negócio, crie um diagrama de classes (mermaid tem esse diagrama) com essas entidades e suas relações.>
+<INF: dados manipulados e gerenciados: origem, regras de validação, relações, ciclo de vida, retenção, sensibilidade; tratamento de dado inválido, ausente ou duplicado. Se envolver entidades de negócio, crie um diagrama de classes com essas entidades e suas relações.>
 
 ### 2.5 Comportamentos por eventos e estados
 <CMP: estados, eventos, transições e reações. Inclua eventos inesperados ou fora de ordem, tempos esgotados e estados de erro com a forma de recuperação. Tabela estado x evento e diagrama de estados.>
