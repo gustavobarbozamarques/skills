@@ -79,10 +79,10 @@ Em cada subseção, cubra o caminho feliz e as exceções e erros.
 <INT: sistemas, pessoas e dispositivos com que interage; o que entra e sai; o que fazer quando a outra parte falha.>
 
 ### 2.3 Funções
-<RF: para cada função: descrição, ator, pré-condições, fluxo principal, fluxos de exceção, resultado e critérios de aceite.>
+<RF: para cada função: descrição, ator, pré-condições, fluxo principal, fluxos de exceção, resultado e critérios de aceite. Inicie essa seção com um diagrama de casos de uso (novas versões do mermaid tem esse diagrama) que mostre as funções que cada ator executa.>
 
 ### 2.4 Informações
-<INF: dados manipulados e gerenciados: origem, regras de validação, relações, ciclo de vida, retenção, sensibilidade; tratamento de dado inválido, ausente ou duplicado.>
+<INF: dados manipulados e gerenciados: origem, regras de validação, relações, ciclo de vida, retenção, sensibilidade; tratamento de dado inválido, ausente ou duplicado. Se envolver entidades de negócio, crie um diagrama de classes (mermaid tem esse diagrama) com essas entidades e suas relações.>
 
 ### 2.5 Comportamentos por eventos e estados
 <CMP: estados, eventos, transições e reações. Inclua eventos inesperados ou fora de ordem, tempos esgotados e estados de erro com a forma de recuperação. Tabela estado x evento e diagrama de estados.>
@@ -96,10 +96,10 @@ Em cada subseção, cubra o caminho feliz e as exceções e erros.
 <Solução em poucas linhas. D: cada decisão com alternativas consideradas, escolha e motivo.>
 
 ### 3.2 Visão estrutural
-<Componentes externos à solução, componentes internos da solução com seus relacionamentos e responsabilidades, dependências, modelo de dados, interfaces e contratos, implantação.>
+<Componentes externos à solução, componentes internos da solução com seus relacionamentos e responsabilidades, dependências, modelo de dados, interfaces e contratos, implantação. Use diagramas e tabelas de apoio.>
 
 ### 3.3 Visão comportamental
-<Lógica e regras de cada componente, máquinas de estado, processamentos assíncronos.>
+<Lógica e regras de cada componente, fluxogramas, máquinas de estado, processamentos assíncronos.>
 
 ### 3.4 Visão de interações
 <Diagramas de sequência dos fluxos principais e dos fluxos de erro mais importantes.>
