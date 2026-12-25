@@ -1,11 +1,11 @@
 ---
 name: create-intent
-description: Use para capturar e esclarecer a intenção do autor, externalizando essa intenção de forma estruturada em um arquivo intend.md, eliminando dúvidas, ambiguidades e lacunas no processo.
+description: Use para capturar e esclarecer a intenção do autor, externalizando essa intenção de forma estruturada em um arquivo intend.md, eliminando dúvidas, ambiguidades, lacunas e delimitando o escopo e restrições no processo.
 ---
 
 # Criar intent.md
 
-Registre a intenção uma única vez, nas palavras de quem a teve, em um arquivo intent.md. Esta skill termina na criação do arquivo intent.md. Não escreva spec, desenho técnico, plano de tarefas nem código.
+Registre a intenção uma única vez, nas palavras de quem a teve, em um arquivo intent.md. Esta skill termina na criação do arquivo intent.md. O foco é no esclarecimento da intenção do autor e na compreensão do problema a ser resolvido. Ainda não é hora de oferecer soluções, não escreva spec, desenho técnico, plano de tarefas nem código. As soluções serão abordadas em outra etapa, depois.
 
 ## Papéis
 
@@ -24,7 +24,7 @@ Peça ao autor que descreva, com as próprias palavras:
 
 ## Passo 2: brainstorm até ficar concreto
 
-Faça rodadas de perguntas sobre o problema, os resultados esperados, usuários e sistemas afetados, escopo e restrições.
+Faça rodadas de perguntas sobre o problema, os resultados esperados, usuários e sistemas afetados, escopo e restrições. Não pergunte sobre detalhes da solução, a solução apropriada será refinada futuramente, o foco deve ser a compreensão do problema, os limites, restrições e resultados esperados. Também foque apenas no caminho feliz por hora, cenários de excessões serão refinados futuramente.
 
 - Faça poucas perguntas por vez. Junto com as perguntas, sugira 2 ou 3 respostas para o usuário escolher ou responder outra coisa.
 - Não repita o que já foi respondido.
