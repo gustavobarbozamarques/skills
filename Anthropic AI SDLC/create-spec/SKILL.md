@@ -53,7 +53,7 @@ Orientações:
 - Numere com identificadores para referência e rastreio: CTX, INT, RF, INF, CMP, RQ (requisitos) e D (decisões).
 - Cada requisito deve ser verificável. Em vez de "deve ser rápido", escreva "responde em até 2 s com 100 usuários simultâneos". Se o número não for conhecido, registre em Questões em aberto.
 - Em Requisitos, descreva o que é necessário, sem escolher tecnologia. Escolhas vão para Projeto, exceto quando forem restrição do intent.md.
-- Use diagramas Mermaid onde esclarecem (contexto, componentes, dados, estados, sequência), sempre com um texto curto explicando. Pode usar diagramas tanto na seção de requisitos quanto na sessão técnica.
+- Use diagramas Mermaid onde esclarecem (contexto, componentes, dados, estados, sequência), sempre com um texto curto explicando. Pode usar diagramas tanto na seção de requisitos quanto na sessão técnica. Caso tnha muita informação no diagrama, pode também completmentar o diagrama com uma tabela auxiliar com mais detalhes, mas é importante a visão de diagramas.
 - Ajuste a profundidade ao tamanho do problema. Se uma subseção não se aplica, mantenha o título e diga por quê em uma linha, para mostrar que foi considerada.
 - Preserve o vocabulário do autor.
 
@@ -96,7 +96,7 @@ Em cada subseção, cubra o caminho feliz e as exceções e erros.
 <Solução em poucas linhas. D: cada decisão com alternativas consideradas, escolha e motivo.>
 
 ### 3.2 Visão estrutural
-<Componentes e responsabilidades, dependências, modelo de dados, interfaces e contratos, implantação.>
+<Componentes externos à solução, componentes internos da solução com seus relacionamentos e responsabilidades, dependências, modelo de dados, interfaces e contratos, implantação.>
 
 ### 3.3 Visão comportamental
 <Lógica e regras de cada componente, máquinas de estado, processamentos assíncronos.>

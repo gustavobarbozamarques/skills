@@ -26,12 +26,14 @@ Peça ao autor que descreva, com as próprias palavras:
 
 Faça rodadas de perguntas sobre o problema, os resultados esperados, usuários e sistemas afetados, escopo e restrições. Não pergunte sobre detalhes da solução, a solução apropriada será refinada futuramente, o foco deve ser a compreensão do problema, os limites, restrições e resultados esperados. Também foque apenas no caminho feliz por hora, cenários de excessões serão refinados futuramente.
 
-- Faça poucas perguntas por vez. Junto com as perguntas, sugira 2 ou 3 respostas para o usuário escolher ou responder outra coisa.
+- Faça poucas perguntas por vez. Junto com as perguntas, sugira 2 ou 3 respostas para o usuário escolher. Junto de cada resposta exiba vantagens e desvantagens dela em linguagem clara. Recomende uma resposta. O usuário também pode fornecer outra resposta se ele quiser.
 - Não repita o que já foi respondido.
-- Não invente respostas. O que ninguém souber vai para Questões em aberto.
+- Não invente respostas sem a confirmação do usuário. O que ninguém souber vai para Questões em aberto.
 - Preserve o vocabulário do autor; não converta em user stories ou algum outro formato. Use o template do passo 3.
 
 ## Passo 3: redigir o arquivo
+
+Antes de redigir, resuma em poucas linhas as decisões principais e peça confirmação.
 
 Use listas numeradas em cada uma das seções para fácil referência.
 
