@@ -96,7 +96,7 @@ Em cada subseção, cubra o caminho feliz e as exceções e erros.
 <Solução em poucas linhas. D: cada decisão com alternativas consideradas, escolha e motivo.>
 
 ### 3.2 Visão estrutural
-<Componentes externos à solução, componentes internos da solução com seus relacionamentos e responsabilidades, dependências, modelo de dados, interfaces e contratos, implantação. Use diagramas e tabelas de apoio.>
+<Componentes externos à solução, componentes internos da solução com seus relacionamentos e responsabilidades (promova desacoplamento entre os componentes também leve em conta a segurança, desempenho e resiliência ao projetá-los), dependências, modelo de dados, interfaces e contratos, implantação. Use diagramas e tabelas de apoio.>
 
 ### 3.3 Visão comportamental
 <Lógica e regras de cada componente, fluxogramas, máquinas de estado, processamentos assíncronos.>
